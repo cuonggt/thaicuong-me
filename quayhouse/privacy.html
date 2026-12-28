@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quayhouse privacy policy</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="icon.png" alt=""><a href="./">Quayhouse</a></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="small">In force from 28 December 2026. Quayhouse is made by Cuong Giang.</p>
+<p class="lead">Quayhouse is an app that runs on your computer. It has no accounts and no server of ours, so we do not receive, see or store your data. This page says what the app itself reads, where that is kept, and where it goes when you send it somewhere.</p>
+
+<h2>What Quayhouse reads from Google</h2>
+<p>Nothing, unless you connect a Google account in Quayhouse to add a source. It then has access to:</p>
+<ul>
+<li><strong>Your email address</strong>, to show which account is signed in.</li>
+<li><strong>Google Sheets, to read only</strong> (<code>spreadsheets.readonly</code>). Quayhouse reads the spreadsheets whose links you paste: their name, their tabs and the cells of the tabs you choose. It cannot change a spreadsheet, and cannot list the ones you have.</li>
+<li><strong>BigQuery</strong> (<code>bigquery</code>). Quayhouse lists your projects' datasets and tables, shows a table's first rows, prices queries, runs the ones you choose, and stops them if you ask. Google has no narrower permission that lets an app stop a query that is running. Quayhouse does not offer any way to write to BigQuery.</li>
+</ul>
+
+<h2>What it is used for</h2>
+<p>Only to do what you asked for in the app: copy the tables you chose into your own warehouse, keep them up to date on the schedule you set, and show, chart, check and answer questions about them. Google user data is not used for advertising, is not sold, and is not used by us to develop, improve or train any AI model.</p>
+
+<h2>Where it is kept</h2>
+<ul>
+<li>What is copied is kept in your project's folder: on your computer or, if you set the project up that way, in a storage bucket of your own.</li>
+<li>The permission Google gives (a refresh token) is kept in your system's own password store: the Keychain on a Mac, Credential Manager on Windows. So are the passwords and keys of your other sources.</li>
+</ul>
+
+<h2>Who else it goes to</h2>
+<p>Nobody, unless you use one of these. Each can include data that came from Google.</p>
+<ul>
+<li><strong>Claude, by Anthropic.</strong> Used only once you have given Quayhouse your own Anthropic API key, and then ask a question, use Copilot, set a briefing to run on a schedule, or have a folder of documents researched. Anthropic is sent your question, the names and types of your tables and columns, what your Field Guide says of them, and the results of the queries and lookups that answer it, up to 2,048 rows a result. In Settings you can have a project share names and types only, and then none of its rows are sent. For research, you see every excerpt before it is sent. Anthropic handles what it receives under the terms of your own account with it.</li>
+<li><strong>An AI assistant you connect</strong>, such as Claude Code, Claude Desktop or Cursor. It can ask about your warehouse under the same rule.</li>
+<li><strong>A place you publish to</strong>: a database, folder or bucket that you set up and choose the tables for.</li>
+</ul>
+<p>Quayhouse's use of information received from Google APIs, and its transfer of that information to any other app, adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Taking it back</h2>
+<ul>
+<li><strong>Sign out</strong> of a Google account in Quayhouse's Settings. That deletes the permission from your computer and asks Google to cancel it. You can also cancel it at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li><strong>Remove</strong> a source in Quayhouse, and choose whether the tables copied from it go too. Or delete the project: on a Mac its folder goes to the Trash, and is gone once you empty that. What is in a bucket of your own, or was published somewhere, is yours to delete there.</li>
+</ul>
+<p>We hold none of it, so there is nothing for us to delete.</p>
+
+<h2>What else goes over the network</h2>
+<ul>
+<li>The databases, buckets and web addresses you add as sources.</li>
+<li>Updates, only if you turn them on in Settings. The app then asks GitHub, which hosts the downloads, whether there is a new version. GitHub sees your IP address, as it would for any download.</li>
+</ul>
+<p>There is no tracking, no analytics and no automatic crash reporting. If something goes wrong, Quayhouse can write a report for you to read, and it goes nowhere unless you send it. A licence key is checked on your computer.</p>
+
+<h2>Your other information</h2>
+<p>If you write to us we have your message and your address, and use them to answer you. This website sets no cookies and has no analytics.</p>
+
+<h2>Changes, and questions</h2>
+<p>If this policy changes, the new one is published here with its date, and before Quayhouse uses Google data in any new way it asks you first. Questions: <a href="mailto:thaicuong.giang@gmail.com">thaicuong.giang@gmail.com</a>.</p>
+</main>
+<footer><a href="./">Quayhouse</a></footer>
+</body>
+</html>

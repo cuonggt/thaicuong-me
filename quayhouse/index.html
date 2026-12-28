@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quayhouse: your clients' figures, every morning, on your Mac</title>
+<meta name="description" content="Quayhouse is a data warehouse on your Mac. It copies each business's data from its own databases, spreadsheets and files, checks it, and answers questions with the source under every figure.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="icon.png" alt="">Quayhouse</header>
+<main>
+<h1>Each client's figures, every morning, with the source under every one</h1>
+<p class="lead">Quayhouse is a data warehouse on your Mac, for people who look after the numbers of more than one business. Each business is a project of its own, with its own sources, models and reports.</p>
+<p><a class="get" href="https://github.com/cuonggt/quayhouse-releases/releases">Downloads on GitHub</a></p>
+<p class="small">The first version is being made ready, and will be there. It needs macOS 13.3 or later, Apple silicon or Intel. Free with one project. For the first 14 days you can make as many as you want, and all of them go on working after that.</p>
+
+<figure>
+<img src="ask.png" width="2000" height="1250" alt="An answer in Quayhouse. Under each figure is the query it came from and the date of the data, and a line says that one of the tables it rests on has days with no rows.">
+<figcaption>The sample that comes with Quayhouse. It says which figure came from which query, which one was worked out, and that a table underneath has days missing.</figcaption>
+</figure>
+
+<h2>What it does</h2>
+<ul>
+<li><strong>Brings the data together.</strong> MySQL, PostgreSQL, MongoDB, BigQuery, Google Sheets, and CSV, Excel, JSON, Parquet, SQLite and DuckDB files. Databases and spreadsheets are copied again on a schedule you set.</li>
+<li><strong>Checks it.</strong> It says how old each table is, finds the days that are missing, and reads them again when you ask.</li>
+<li><strong>Answers questions.</strong> Ask in plain words, with your own Anthropic API key, and see the queries behind the answer.</li>
+<li><strong>Reports on a schedule.</strong> A briefing asks the same questions every morning, and each one can be saved as a PDF.</li>
+<li><strong>Leaves the source alone.</strong> It reads the databases and spreadsheets you connect, and never writes to them.</li>
+</ul>
+
+<h2>Why it asks for your Google account</h2>
+<p>Only if you add a Google spreadsheet or BigQuery as a source. Quayhouse then reads the spreadsheets whose links you paste, and runs the BigQuery queries you choose, and keeps the results on your Mac. It cannot change a spreadsheet or list the ones you have. The <a href="privacy.html">privacy policy</a> says exactly what it reads, where that is kept, and who else can see it.</p>
+
+<h2>Where your data is</h2>
+<p>On your Mac. There is no Quayhouse account and no Quayhouse server, so we never receive your data.</p>
+</main>
+<footer><a href="privacy.html">Privacy policy</a> · <a href="mailto:thaicuong.giang@gmail.com">thaicuong.giang@gmail.com</a> · Made by Cuong Giang</footer>
+</body>
+</html>
