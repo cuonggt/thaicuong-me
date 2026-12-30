@@ -3,38 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quayhouse: your clients' figures, every morning, on your Mac</title>
-<meta name="description" content="Quayhouse is a data warehouse on your Mac. It copies each business's data from its own databases, spreadsheets and files, checks it, and answers questions with the source under every figure.">
+<title>Quayhouse for Apple silicon Macs · Client reporting</title>
+<meta name="description" content="Keep a local data warehouse for each client on your Mac. Spot missing days and check the figures behind each report. Requires Apple silicon and macOS 13.3 or later.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header><img src="icon.png" alt="">Quayhouse</header>
+<body class="home">
+<header>
+  <img src="icon.png" alt="">Quayhouse
+  <nav aria-label="On this page"><a href="#demo">Demo</a><a href="#licence">Licences</a><a href="privacy.html">Privacy</a></nav>
+</header>
 <main>
-<h1>Each client's figures, every morning, with the source under every one</h1>
-<p class="lead">Quayhouse is a data warehouse on your Mac, for people who look after the numbers of more than one business. Each business is a project of its own, with its own sources, models and reports.</p>
-<p><a class="get" href="https://github.com/cuonggt/quayhouse-releases/releases">Downloads on GitHub</a></p>
-<p class="small">The first version is being made ready, and will be there. It needs macOS 13.3 or later, Apple silicon or Intel. Free with one project. For the first 14 days you can make as many as you want, and all of them go on working after that.</p>
+  <div class="intro">
+    <h1>Catch missing data before you send the report.</h1>
+    <p class="lead">Quayhouse gives each client a separate data warehouse on your Mac. Bring databases and files together, spot gaps in sales and check the numbers behind every answer.</p>
+    <a class="get" href="https://github.com/cuonggt/quayhouse-releases/releases/download/v0.1.0/Quayhouse_0.1.0_aarch64.dmg">Download for Apple silicon</a>
+    <p class="small">Apple silicon only · macOS 13.3 or later<br>
+      Free with one project · <a href="#install">Installation guide</a>
+    </p>
+  </div>
 
-<figure>
-<img src="ask.png" width="2000" height="1250" alt="An answer in Quayhouse. Under each figure is the query it came from and the date of the data, and a line says that one of the tables it rests on has days with no rows.">
-<figcaption>The sample that comes with Quayhouse. It says which figure came from which query, which one was worked out, and that a table underneath has days missing.</figcaption>
-</figure>
+  <figure id="demo">
+    <video controls playsinline preload="none" width="1600" height="900" poster="tour.png" aria-label="Quayhouse demo with sample data" aria-describedby="story">
+      <source src="quayhouse.mp4" type="video/mp4">
+      <a href="quayhouse.mp4">Open the demo</a>
+    </video>
+    <figcaption id="story">A 90-second silent walkthrough with sample data. See why July sales look low at Bean &amp; Brew.</figcaption>
+    <details>
+      <summary>Read the walkthrough</summary>
+      <ol>
+        <li>On the Dashboard, July’s striped bar shows that sales data may be incomplete. Overview flags seven days with no orders, July 13–19.</li>
+        <li>Choose <strong>Check it…</strong> and then <strong>Read orders.csv again</strong>. In this example, the updated file adds 724 rows to the local copy. Check the dates again and the gap is gone.</li>
+        <li>With an Anthropic API key, ask which shop led last month. District 1 took $48,210.40 in this example. Expand <strong>How it got there</strong> and <strong>The SQL</strong> to see the query and its results.</li>
+        <li>Pick a briefing template, edit its questions and set a schedule. Review the latest report and save a PDF as separate pages or one tall page.</li>
+        <li>Open a separate project for the next client. Each has its own tables, models and reports.</li>
+      </ol>
+    </details>
+  </figure>
 
-<h2>What it does</h2>
-<ul>
-<li><strong>Brings the data together.</strong> MySQL, PostgreSQL, MongoDB, BigQuery, Google Sheets, and CSV, Excel, JSON, Parquet, SQLite and DuckDB files. Databases and spreadsheets are copied again on a schedule you set.</li>
-<li><strong>Checks it.</strong> It says how old each table is, finds the days that are missing, and reads them again when you ask.</li>
-<li><strong>Answers questions.</strong> Ask in plain words, with your own Anthropic API key, and see the queries behind the answer.</li>
-<li><strong>Reports on a schedule.</strong> A briefing asks the same questions every morning, and each one can be saved as a PDF.</li>
-<li><strong>Leaves the source alone.</strong> It reads the databases and spreadsheets you connect, and never writes to them.</li>
-</ul>
+  <section class="features" aria-label="How Quayhouse works">
+    <div>
+      <h2>Bring sources together</h2>
+      <p>Read MySQL, PostgreSQL and MongoDB alongside CSV, Excel, JSON, Parquet, SQLite and DuckDB files. Schedule database copies without changing the source.</p>
+    </div>
+    <div>
+      <h2>Check the figures</h2>
+      <p>See when a table was last copied and which days are missing. Run SQL, chart the results and pin the queries you use every week. No AI key needed.</p>
+    </div>
+    <div>
+      <h2>Prepare a briefing</h2>
+      <p>With your own Anthropic API key, ask questions on a schedule while Quayhouse is running. Review the numbers and their sources before sharing a PDF. Anthropic bills you directly.</p>
+    </div>
+  </section>
 
-<h2>Why it asks for your Google account</h2>
-<p>Only if you add a Google spreadsheet or BigQuery as a source. Quayhouse then reads the spreadsheets whose links you paste, and runs the BigQuery queries you choose, and keeps the results on your Mac. It cannot change a spreadsheet or list the ones you have. The <a href="privacy.html">privacy policy</a> says exactly what it reads, where that is kept, and who else can see it.</p>
+  <section id="licence" aria-labelledby="terms">
+    <h2 id="terms">One project free. A licence for more.</h2>
+    <p>Create as many projects as you like during your first 14 days. Every project you make keeps working after the trial. If you already have a project, you’ll need a licence to add another.</p>
+    <p>A licence gives one person unlimited projects and a year of updates. Keep using the versions it covers for as long as you like. Renew only if you want to add projects on a newer version.</p>
+    <a class="get" href="mailto:thaicuong.giang@gmail.com?subject=Quayhouse%20licence%20pricing">Request licence pricing</a>
+    <p class="small">We’ll reply with pricing and how to buy. Once you have your key, paste it into <strong>Settings → License</strong> and choose <strong>Use this key</strong>. Quayhouse checks it offline.</p>
+    <p>Need help with your first client? <a href="mailto:thaicuong.giang@gmail.com?subject=Quayhouse%20setup">Ask about paid setup</a> for one business, up to two sources, five metrics, a dashboard and a scheduled briefing.</p>
+  </section>
 
-<h2>Where your data is</h2>
-<p>On your Mac. There is no Quayhouse account and no Quayhouse server, so we never receive your data.</p>
+  <section class="facts" aria-label="Getting started">
+    <h2 id="install">Will Quayhouse run on my Mac?</h2>
+    <p>Choose <strong>Apple menu → About This Mac</strong>. Look for an Apple chip (such as Apple M1) and macOS 13.3 or later.</p>
+    <h2>How do I install Quayhouse 0.1.0?</h2>
+    <p>Open <code>Quayhouse_0.1.0_aarch64.dmg</code> and drag Quayhouse to Applications. We signed the app and disk image with our Developer ID, and Apple notarized both.</p>
+    <p>Launch Quayhouse and choose <strong>Open the sample</strong> to explore 18 months of sales across eight Bean &amp; Brew coffee shops. You can try it without an account, an API key or any client data.</p>
+    <h2>Where does client data go?</h2>
+    <p>The warehouse lives on your Mac by default. Quayhouse has no account or cloud service of its own. When you use AI, what goes to Anthropic depends on each project’s sharing settings. The <a href="privacy.html">privacy policy</a> explains what leaves your computer and when.</p>
+    <h2>Why does Quayhouse ask for a Google account?</h2>
+    <p>Only when you connect Google Sheets or sign in to BigQuery with a browser. Quayhouse reads the spreadsheets whose links you paste and runs the BigQuery queries you choose. It cannot change a spreadsheet or list your spreadsheets. Version 0.1.0 requires your own Google OAuth client for browser sign-in.</p>
+  </section>
 </main>
 <footer><a href="privacy.html">Privacy policy</a> · <a href="mailto:thaicuong.giang@gmail.com">thaicuong.giang@gmail.com</a> · Made by Cuong Giang</footer>
 </body>
