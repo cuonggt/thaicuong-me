@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://quayhouse.thaicuong.me/">
+<script>
+const destinations = new Map([
+  ['#licence', '/licenses'], ['#pricing', '/#pricing'], ['#demo', '/#demo'], ['#install', '/#faq']
+]);
+location.replace('https://quayhouse.thaicuong.me' + (destinations.get(location.hash) || '/'));
+</script>
 <title>Quayhouse for Apple silicon Macs · Client reporting</title>
 <meta name="description" content="Keep a local data warehouse for each client on your Mac. Spot missing days and check the figures behind each report. Requires Apple silicon and macOS 13.3 or later.">
 <link rel="icon" href="icon.png">
@@ -60,7 +67,7 @@
     <h2 id="terms">One project free. A licence for more.</h2>
     <p>Create as many projects as you like during your first 14 days. Every project you make keeps working after the trial. If you already have a project, you’ll need a licence to add another.</p>
     <p>A licence gives one person unlimited projects and a year of updates. Keep using the versions it covers for as long as you like. Renew only if you want to add projects on a newer version.</p>
-    <a class="get" href="https://checkout.thaicuong.me/">Buy a licence for $249 USD</a>
+    <a class="get" href="https://quayhouse.thaicuong.me/licenses">Buy a licence for $249 USD</a>
     <p class="small">One payment · No automatic renewal · <a href="refunds.html">Full refund within 14 days</a> · <a href="privacy.html#purchases">Purchase privacy</a></p>
     <p>After checkout, you’ll get your key in your browser and by email. Paste it into <strong>Settings → License</strong> and choose <strong>Use this key</strong>. Quayhouse checks it offline.</p>
     <p>Need help with your first client? <a href="mailto:thaicuong.giang@gmail.com?subject=Quayhouse%20setup">Ask about paid setup</a> for one business, up to two sources, five metrics, a dashboard and a scheduled briefing.</p>
